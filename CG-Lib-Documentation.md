@@ -28,7 +28,7 @@ local CgLib = loadstring(game:HttpGet("https://raw.githubusercontent.com/CGB-Coo
 ### Create the GUI
 ```lua
 local GUI = CgLib:Create{
-    Name = "Mercury",
+    Name = "CoolGamer",
     Size = UDim2.fromOffset(600, 400),
     Theme = CgbLib.Themes.Dark,
     Link = "https://github.com/CGB-CoolGamerBoy/CG-Lib"
