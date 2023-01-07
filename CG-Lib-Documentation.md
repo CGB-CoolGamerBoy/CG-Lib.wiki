@@ -28,10 +28,10 @@ local CgLib = loadstring(game:HttpGet("https://raw.githubusercontent.com/CGB-Coo
 ### Create the GUI
 ```lua
 local GUI = CgLib:Create{
-    Name = "CoolGamer",
+    Name = "CoolGamer", -- GUI Name
     Size = UDim2.fromOffset(600, 400),
-    Theme = CgbLib.Themes.Dark,
-    Link = "https://github.com/CGB-CoolGamerBoy/CG-Lib"
+    Theme = CgLib.Themes.Dark,
+    Link = "" -- The link you want to display in the GUI. Ex: https://github.com/CGB-CoolGamerBoy/CG-Lib
 }
 ```
 
@@ -66,7 +66,9 @@ Tab:Toggle{
 ```lua
 Tab:Textbox{
 	Name = "Textbox",
-	Callback = function(text) end
+	Callback = function(text) 
+             -- Declare textbox function here, could be a key system
+        end
 }
 ```
 
@@ -100,7 +102,9 @@ Tab:Slider{
 	Default = 50,
 	Min = 0,
 	Max = 100,
-	Callback = function() end
+	Callback = function() 
+           -- Slider function (walk speed, jump power, etc)
+        end
 }
 ```
 
@@ -109,7 +113,7 @@ Tab:Slider{
 Tab:Keybind{
 	Name = "Keybind",
 	Keybind = nil,
-	Description = nil
+	Description = nil -- What does this keybind do?
 }
 ```
 
@@ -136,7 +140,9 @@ GUI:Notification{
 	Title = "Alert",
 	Text = "You shall bump the thread on V3rmillion!",
 	Duration = 3,
-	Callback = function() end
+	Callback = function() 
+            -- What to do when this notification is shown
+        end
 }
 ```
 
